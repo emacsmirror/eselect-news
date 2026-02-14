@@ -6,6 +6,8 @@ Emacs package for reading Gentoo news from:
 eselect news read all
 ```
 
+![eselect-news demo](demo.webp)
+
 ## Command
 
 - `M-x eselect-news`
