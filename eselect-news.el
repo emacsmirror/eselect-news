@@ -6,8 +6,8 @@
 ;; Maintainer: Marcin Kolenda <https://gitlab.com/cestrand>
 ;; Version: 0.1.0
 ;; Package-Requires: ((emacs "27.1"))
-;; Keywords: tools, convenience
-;; URL: https://github.com/marcin/emacs-eselect-news
+;; Keywords: Gentoo, convenience
+;; URL: https://gitlab.com/cestrand/emacs-eselect-news
 ;; SPDX-License-Identifier: GPL-3.0-or-later
 ;;
 ;; eselect-news is free software: you can redistribute it and/or modify
@@ -25,7 +25,7 @@
 
 ;;; Commentary:
 
-;; Minimal TUI for `eselect news read all`.
+;; Minimal UI for `eselect news read all`.
 ;;
 ;; Entry point:
 ;;   M-x eselect-news
